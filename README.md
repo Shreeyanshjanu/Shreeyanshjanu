@@ -1,17 +1,15 @@
-<a href="https://portfolioshreeyansh.netlify.app/"><img src="assets/station.svg" width="100%" alt="Shreeyansh Janu, Churu, Rajasthan. AI/ML, computer vision and retrieval-augmented generation. Open my Flutter portfolio."></a>
+
+<a href="https://portfolioshreeyansh.netlify.app/"><img src="assets/station.svg" width="100%" alt="Shreeyansh Janu, Churu, Rajasthan. AI/ML, NLP, Generative AI and RAG. Explore my portfolio."></a>
 
 <p align="center">
   <a href="https://portfolioshreeyansh.netlify.app/"><strong>Explore my portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://drive.google.com/file/d/1l-N7hlRVEFO_8cZUdyKrwRQTbtSigwGf/view?usp=sharing"><strong>Resume</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:arthurmorgan5984@gmail.com"><strong>Email</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/shreeyanshjanu/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/shreeyanshjanu/"><strong>LeetCode</strong></a> &nbsp; · &nbsp;
   <a href="#model-challenge"><strong>Try the ML challenge</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/Shreeyanshjanu?tab=repositories"><strong>All repositories</strong></a>
 </p>
-
-<!-- EDIT ME: Replace these examples, then move only the links you want into the paragraph above.
-  <a href="mailto:you@example.com">Email</a>
-  <a href="https://example.com/resume.pdf">Resume</a>
-  <a href="https://leetcode.com/u/YOUR_HANDLE/">LeetCode</a>
--->
 
 I turn ideas into intelligent applications with **Python, AI/ML, NLP, and LLMs**. From building RAG-powered AI tutors and exploring agentic workflows to developing intelligent applications, I enjoy working across the AI stack and building **end-to-end AI solutions**, from experimentation and model development to backend integration and deployment. I'm particularly interested in creating AI systems that are not just functional, but **accurate, adaptable, and genuinely useful.**
 
