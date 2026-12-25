@@ -13,7 +13,7 @@
   <a href="https://leetcode.com/u/YOUR_HANDLE/">LeetCode</a>
 -->
 
-I build **computer vision and retrieval-augmented generation (RAG)** projects in Python. My satellite app estimates detail between pixels, and my AI tutor points you to the page behind an answer. Both keep me asking the same question: **how do I check what the model got right?**
+I turn ideas into intelligent applications with **Python, AI/ML, NLP, and LLMs**. From building RAG-powered AI tutors and exploring agentic workflows to developing intelligent applications, I enjoy working across the AI stack and building **end-to-end AI solutions**, from experimentation and model development to backend integration and deployment. I'm particularly interested in creating AI systems that are not just functional, but **accurate, adaptable, and genuinely useful.**
 
 ## Featured AI/ML projects
 
