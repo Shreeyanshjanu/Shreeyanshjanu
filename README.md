@@ -1,5 +1,5 @@
 
-<a href="https://portfolioshreeyansh.netlify.app/"><img src="assets/station.svg" width="100%" alt="Shreeyansh Janu, Churu, Rajasthan. AI/ML, NLP, Generative AI and RAG. Explore my portfolio."></a>
+<a href="https://shreeyansh-portfolio-mh7zvp0ap-arthurmorgan5984-3393s-projects.vercel.app/"><img src="assets/station.svg" width="100%" alt="Shreeyansh Janu, Churu, Rajasthan. AI/ML, NLP, Generative AI and RAG. Explore my portfolio."></a>
 
 <p align="center">
   <a href="https://portfolioshreeyansh.netlify.app/"><strong>Explore my portfolio</strong></a> &nbsp; · &nbsp;
